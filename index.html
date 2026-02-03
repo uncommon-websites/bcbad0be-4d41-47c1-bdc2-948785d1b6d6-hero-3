@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>adm INSIGHT Hero Recreation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'company-lime': '#cbf29a',
+                        'company-cream': '#f8f8f4',
+                        'company-green': '#15321e',
+                        'company-dark': '#0f2615',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom underline style for the link */
+        .link-underline {
+            text-decoration: none;
+            border-bottom: 1px solid currentColor;
+            padding-bottom: 2px;
+        }
+        body {
+            background-color: #f8f8f4;
+            color: #15321e;
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col relative pb-4">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-company-lime w-full py-2.5 text-center text-[11px] md:text-xs font-medium tracking-wide text-company-green cursor-pointer hover:underline">
+        Ready for FCA cryptoasset authorization? &rarr;
+    </div>
+
+    <!-- Navigation -->
+    <nav class="w-full px-6 py-5 md:px-12 flex justify-between items-center bg-company-cream sticky top-0 z-50">
+        <div class="flex items-center gap-10">
+            <!-- Logo -->
+            <a href="#" class="text-2xl font-bold tracking-tight flex items-baseline gap-1 text-company-green">
+                Company<span class="w-2.5 h-2.5 bg-company-green rounded-full"></span>
+            </a>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex gap-8 text-sm font-medium text-company-green/90">
+                <a href="#" class="hover:opacity-70 transition-opacity">Workshops</a>
+                <a href="#" class="hover:opacity-70 transition-opacity">Roadmaps</a>
+                <a href="#" class="hover:opacity-70 transition-opacity">Insights</a>
+            </div>
+        </div>
+
+        <!-- Right Menu -->
+        <div class="flex items-center gap-6 md:gap-8">
+            <a href="#" class="text-sm font-medium text-company-green/90 hover:opacity-70 transition-opacity hidden sm:block">Login</a>
+            <a href="#" class="bg-company-green text-white text-xs md:text-sm font-medium px-5 py-2.5 rounded-full hover:bg-opacity-90 transition-all">
+                Book a Workshop
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <main class="flex-grow flex items-center justify-center px-6 md:px-12 py-8 md:py-16 max-w-[1600px] mx-auto w-full">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center w-full">
+            
+            <!-- Left Content -->
+            <div class="flex flex-col items-start max-w-xl">
+                
+                <!-- Badge/Label -->
+                <div class="flex items-center gap-3 mb-6 md:mb-8">
+                    <span class="border border-company-green/40 rounded-full px-2 py-0.5 text-[10px] font-medium tracking-wider uppercase">
+                        FCA COMPLIANCE
+                    </span>
+                    <span class="text-lg md:text-xl text-company-green font-normal">Regulatory Certainty</span>
+                </div>
+
+                <!-- Headline -->
+                <h1 class="text-5xl md:text-[4rem] lg:text-[4.5rem] leading-[1.05] font-medium text-company-green mb-6 md:mb-8 tracking-tight">
+                    Regulatory certainty for the UK cryptoasset market.
+                </h1>
+
+                <!-- Subtext -->
+                <p class="text-base md:text-lg leading-relaxed text-company-green/80 mb-8 md:mb-10 max-w-md">
+                    Navigate complex FCA requirements with comprehensive regulatory mapping and strategic guidance designed for cryptoasset firms.
+                </p>
+
+                <!-- CTA Buttons -->
+                <div class="flex flex-col sm:flex-row items-start sm:items-center gap-6 sm:gap-8">
+                    <a href="#" class="bg-company-green text-white text-sm md:text-base font-medium px-8 py-4 rounded-full hover:bg-opacity-90 transition-all inline-flex items-center">
+                        Get Authorization Certainty
+                    </a>
+                    
+                    <a href="#" class="group flex items-center gap-1 text-company-green font-medium text-sm md:text-base">
+                        <span class="link-underline group-hover:border-company-green/50 transition-colors">View Roadmap</span>
+                        <span class="transform group-hover:translate-x-1 transition-transform">&rarr;</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Content (Image) -->
+            <div class="relative w-full flex justify-center lg:justify-end">
+                <!-- Using placeholder image to represent the capsule visual -->
+                <img src="https://imolwncbqxugevwmleed.supabase.co/storage/v1/object/public/public-assets/hero-images/bcbad0be-4d41-47c1-bdc2-948785d1b6d6/hero-3-img-0-1770120017392.png" 
+                     alt="DS-01 Daily Synbiotic Capsule" 
+                     class="w-full max-w-md lg:max-w-full h-auto object-contain mix-blend-multiply">
+            </div>
+        </div>
+    </main>
+
+    <!-- Bottom Dark Strip (Peeking footer) -->
+    <div class="absolute bottom-0 left-0 w-full h-3 md:h-4 bg-company-dark rounded-t-[2rem]"></div>
+
+</body>
+</html>
